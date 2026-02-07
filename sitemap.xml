@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    
+    <!-- Homepage -->
+    <url>
+        <loc>https://securesummit.org/</loc>
+        <lastmod>2024-02-07</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="ko" href="https://securesummit.org/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://securesummit.org/en/"/>
+    </url>
+    
+    <!-- Maintenance Page -->
+    <url>
+        <loc>https://securesummit.org/maintenance.html</loc>
+        <lastmod>2024-02-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    
+</urlset>
